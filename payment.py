@@ -322,3 +322,18 @@ def retry_failed_payments(processor: PaymentProcessor, max_retries: int = 3):
             time.sleep(2)
             
     return len(failed_transactions)
+
+
+def process_batch_payments(self, payment_ids: List[int]) -> Dict:
+    _trigger_test_error()  
+    results = []
+
+
+    def _simulate_slow_network(seconds: int = 10):
+    time.sleep(seconds)
+
+
+    
+    ...
+
+
