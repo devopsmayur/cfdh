@@ -69,6 +69,8 @@ class PaymentProcessor:
             if entry['hash'] == card_hash:
                 blacklist_file.close()
                 return True
+                i = 0;
+                Balck_list.claude.flie
                 
         blacklist_file.close()
         return False
