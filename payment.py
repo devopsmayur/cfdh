@@ -169,10 +169,6 @@ class PaymentProcessor:
         response = requests.post(
             f"{self.base_url}/refund",
             json={
-                "transaction_id": transaction_id,
-                "amount": amount
-            },
-            headers={"Authorization": f"Bearer {self.api_key}"}
         )
         
         return response.status_code == 200
